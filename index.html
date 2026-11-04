@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juntto</title>
+<meta name="description" content="Juntto com o empreendedor brasileiro. O app que descomplica seu negócio e te ajuda a prosperar. Em breve.">
+<meta name="theme-color" content="#000B3D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#000B3D; --navy-600:#5C6487; --fundo:#F5F6FA; --verde:#34F0B1; --linha:rgba(0,11,61,.08); }
+  * { box-sizing:border-box; }
+  html, body { margin:0; }
+  body { background:var(--navy); color:#fff; font-family:"Bricolage Grotesque",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+
+  .hero { position:relative; overflow:hidden; min-height:86svh; display:flex; flex-direction:column; justify-content:center; padding:64px 24px 96px; background:var(--navy); color:#fff; }
+  .hero .conteudo { position:relative; z-index:1; width:100%; max-width:920px; margin:0 auto; }
+  .logo { display:block; width:min(560px, 78vw); height:auto; }
+  h1 { margin:28px 0 0; font-size:clamp(34px, 6.4vw, 72px); line-height:1.04; letter-spacing:-.025em; font-weight:600; }
+  h1 em { font-style:normal; color:var(--verde); }
+  .lead { margin:24px 0 0; max-width:30em; font-size:clamp(18px, 2.2vw, 22px); line-height:1.45; color:rgba(255,255,255,.72); }
+  .breve { display:inline-flex; align-items:center; gap:10px; margin-top:40px; padding:12px 22px; border-radius:9999px; background:var(--verde); color:var(--navy); font-size:16px; font-weight:600; }
+  .breve::before { content:""; width:8px; height:8px; border-radius:9999px; background:var(--navy); animation:pulso 1.6s ease-in-out infinite; }
+  @keyframes pulso { 50% { opacity:.25; } }
+  @media (prefers-reduced-motion: reduce) { .breve::before { animation:none; } }
+
+  footer { position:relative; z-index:1; max-width:920px; margin:0 auto; padding:0 24px 40px; font-size:13px; line-height:1.6; color:rgba(255,255,255,.6); }
+  footer a { color:rgba(255,255,255,.8); }
+  .parceiro { display:flex; align-items:center; gap:20px; padding-bottom:20px; border-top:1px solid rgba(255,255,255,.12); padding-top:28px; border-bottom:1px solid rgba(255,255,255,.12); }
+  .parceiro .selo { line-height:0; flex-shrink:0; padding:8px 12px; background:#fff; border-radius:12px; }
+  .parceiro p, .empresa { margin:0; }
+  .empresa { padding-top:20px; }
+  @media (max-width: 640px) {
+    .parceiro { flex-direction:column; align-items:flex-start; gap:12px; }
+    }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="conteudo">
+    <svg class="logo" viewBox="-35 -709 2491 868" role="img" aria-label="Juntto"><path fill="#FFFFFF" d="M34 159L34 159Q21 159 6.5 157.5Q-8 156 -23 153L-23 153L-35 29Q10 35 29 21.5Q48 8 48 -36L48 -36L48 -525L192 -525L192 -32Q192 19 180.5 55.5Q169 92 147.5 115Q126 138 97.5 148.5Q69 159 34 159ZM119 -570L119 -570Q77 -570 55 -588Q33 -606 33 -639L33 -639Q33 -673 55 -691Q77 -709 119 -709L119 -709Q161 -709 183.5 -691Q206 -673 206 -639L206 -639Q206 -606 183.5 -588Q161 -570 119 -570ZM409 14L409 14Q322 14 280 -47.5Q238 -109 238 -237L238 -237L238 -525L383 -525L383 -239Q383 -170 401.5 -141.5Q420 -113 457 -113L457 -113Q483 -113 503.5 -126Q524 -139 539.5 -165Q555 -191 563 -232Q571 -273 571 -330L571 -330L571 -525L715 -525L715 -245L715 0L591 0L594 -210L587 -210Q580 -132 558.5 -82.5Q537 -33 500 -9.5Q463 14 409 14ZM911 0L767 0L767 -285L766 -525L890 -525L886 -303L895 -303Q901 -383 921.5 -435Q942 -487 979.5 -513Q1017 -539 1075 -539L1075 -539Q1161 -539 1204 -480.5Q1247 -422 1247 -304L1247 -304L1247 0L1103 0L1103 -288Q1103 -351 1084.5 -382Q1066 -413 1025 -413L1025 -413Q990 -413 964.5 -389Q939 -365 925 -313Q911 -261 911 -176L911 -176L911 0ZM2198 14L2198 14Q2123 14 2064.5 -16.5Q2006 -47 1973.5 -108Q1941 -169 1941 -262L1941 -262Q1941 -357 1975 -418Q2009 -479 2067.5 -509Q2126 -539 2199 -539L2199 -539Q2275 -539 2333 -508.5Q2391 -478 2423.5 -416.5Q2456 -355 2456 -262L2456 -262Q2456 -166 2422 -105Q2388 -44 2329.5 -15Q2271 14 2198 14ZM2201 -94L2201 -94Q2236 -94 2260 -113Q2284 -132 2297 -168Q2310 -204 2310 -254L2310 -254Q2310 -309 2296 -346.5Q2282 -384 2256.5 -404.5Q2231 -425 2195 -425L2195 -425Q2161 -425 2136.5 -406Q2112 -387 2099.5 -350.5Q2087 -314 2087 -263L2087 -263Q2087 -184 2117 -139Q2147 -94 2201 -94Z"/><path fill="#34F0B1" d="M1496 11L1496 11Q1409 11 1365.5 -34Q1322 -79 1322 -173L1322 -173L1322 -411L1263 -411L1263 -505L1271 -505Q1326 -511 1349.5 -540.5Q1373 -570 1378 -630L1378 -630L1379 -643L1465 -643L1465 -525L1590 -525L1590 -408L1465 -408L1465 -186Q1465 -148 1483.5 -131Q1502 -114 1530 -114L1530 -114Q1545 -114 1560.5 -118.5Q1576 -123 1590 -131L1590 -131L1590 -3Q1561 5 1538 8Q1515 11 1496 11ZM1823 11L1823 11Q1736 11 1692.5 -34Q1649 -79 1649 -173L1649 -173L1649 -411L1590 -411L1590 -505L1598 -505Q1653 -511 1676.5 -540.5Q1700 -570 1705 -630L1705 -630L1706 -643L1792 -643L1792 -525L1917 -525L1917 -408L1792 -408L1792 -186Q1792 -148 1810.5 -131Q1829 -114 1857 -114L1857 -114Q1872 -114 1887.5 -118.5Q1903 -123 1917 -131L1917 -131L1917 -3Q1888 5 1865 8Q1842 11 1823 11ZM1456 -525H1658V-408H1456Z"/></svg>
+    <h1>com o <em>empreendedor brasileiro</em>.</h1>
+    <p class="lead">O app que descomplica seu negócio e te ajuda a prosperar.</p>
+    <span class="breve">Em breve</span>
+  </div>
+</section>
+
+<footer>
+  <div class="parceiro">
+    <a class="selo" href="https://www.asaas.com" target="_blank" rel="noopener"><img src="https://baas.asaas.com/selos/Servicos_financeiros_Asaas-Reduzida-Positivo.svg?id=ff95f527-bfb0-47a0-846d-49271daa4c5a" alt="Serviços financeiros Asaas" width="120" height="44"></a>
+    <p>Serviços financeiros prestados pelo Asaas, instituição de pagamento autorizada pelo Banco Central. Dúvidas sobre a conta: <a href="tel:08000090037">0800 009 0037</a> ou <a href="mailto:contato@asaas.com.br">contato@asaas.com.br</a>.</p>
+  </div>
+  <p class="empresa">JUNTTO CONSULTORIA EM GESTÃO EMPRESARIAL LTDA · CNPJ 66.632.535/0001-93 · Av. República do Líbano, 251, sala 2205, Torre A, Pina, Recife (PE) · <a href="mailto:contato@juntto.net">contato@juntto.net</a></p>
+</footer>
+</body>
+</html>
